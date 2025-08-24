@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Farah - Projet Bras robotisé</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Verdana', sans-serif;
+      background: linear-gradient(135deg, #a0c4ff, #cde8ff);
+      color: #333;
+    }
+    header {
+      background: #1d4ed8;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+      font-size: 2rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    .container {
+      max-width: 900px;
+      margin: 2rem auto;
+      background: white;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #1d4ed8;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 8px;
+      margin: 1rem 0;
+    }
+    .btn-retour {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #1d4ed8;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: background 0.3s;
+    }
+    .btn-retour:hover {
+      background: #2563eb;
+    }
+    footer {
+      background: #1d4ed8;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+    }
+    footer a {
+      color: #facc15;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 class="titre-projet"> Bras Robotisé </h1>
+    <p>Bras Robotisé — Arduino & Contrôle Bluetooth</p>
+  </header>
+
+    <main>
+    <div class="container">
+      <h2>📌 Description</h2>
+      <p>
+        Conception et réalisation d’un <b>bras robotisé à 5 degrés de liberté</b>, combinant précision mécanique et contrôle électronique avancé. 
+        La <b>partie mécanique</b> a été entièrement modélisée sur <b>SolidWorks</b>, puis fabriquée en <b>PVC</b> léger et résistant, assurant à la fois robustesse et maniabilité. 
+        Chaque articulation est motorisée par un <b>servomoteur MG995</b>, offrant un contrôle précis des mouvements.
+      </p>
+      <p>
+        Le bras est piloté par une <b>carte Arduino</b>, intégrant un <b>module Bluetooth</b> pour la communication sans fil et un <b>circuit d’alimentation sécurisé</b> garantissant la protection des servomoteurs contre les surtensions.
+      </p>
+      <p>
+        L’<b>application mobile</b>, développée avec <b>Kodular</b>, permet de commander chaque articulation de manière individuelle, d’exécuter des mouvements complexes, et de <b>programmer jusqu’à 20 séquences de gestes</b> pour automatiser des tâches ou simuler des manipulations répétitives. 
+        Ce projet illustre la combinaison de la conception mécanique, de l’électronique embarquée et de l’interface utilisateur intuitive pour un système robotique complet.
+      </p>
+    </div>
+
+    <div class="container">
+      <h2>🛠️ Technologies utilisées</h2>
+      <ul>
+        <li>SolidWorks (conception mécanique)</li>
+        <li>PVC (fabrication)</li>
+        <li>Servomoteurs MG995</li>
+        <li>Arduino Uno (carte de commande)</li>
+        <li>Module Bluetooth HC-06</li>
+        <li>Circuit d’alimentation sécurisé pour servomoteurs</li>
+        <li>Kodular (application mobile)</li>
+      </ul>
+    </div>
+
+    <div class="container">
+      <h2>📷 Images</h2>
+      <div class="galerie">
+        <img src="images/bras1.jpg" alt="Bras Robotisé - Vue 1">
+        <img src="images/bras2.jpg" alt="Bras Robotisé - Vue 2">
+        <img src="images/bras3.jpg" alt="Bras Robotisé - Vue 3">
+        <img src="images/bras4.png" alt="Bras Robotisé - Vue 4">
+        <img src="images/bras5.jpg" alt="Bras Robotisé - Vue 5">
+        <img src="images/bras6.jpg" alt="Bras Robotisé - Vue 6">
+        <img src="images/bras7.png" alt="Bras Robotisé - Vue 7">
+        <img src="images/bras8.png" alt="Bras Robotisé - Vue 8">
+      </div>
+    </div>
+  </main>
+
+  <a href="index.html" class="btn-retour">⬅ Retour au portfolio</a>
+
+  <footer>
+    <p>📧 <a href="mailto:FarahBrahim350@gmail.com">FarahBrahim350@gmail.com</a> | 🔗 <a href="https://www.linkedin.com/in/farah-brahim-78807b275">LinkedIn</a></p>
+  </footer>
+</body>
+</html>
+

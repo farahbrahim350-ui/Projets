@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Farah- Projet Carasmart</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Verdana', sans-serif;
+      background: linear-gradient(135deg, #a0c4ff, #cde8ff);
+      color: #333;
+    }
+    header {
+      background: #1d4ed8;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+      font-size: 2rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+    .container {
+      max-width: 900px;
+      margin: 2rem auto;
+      background: white;
+      border-radius: 12px;
+      padding: 2rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #1d4ed8;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 8px;
+      margin: 1rem 0;
+    }
+    .btn-retour {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #1d4ed8;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: background 0.3s;
+    }
+    .btn-retour:hover {
+      background: #2563eb;
+    }
+    footer {
+      background: #1d4ed8;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+    }
+    footer a {
+      color: #facc15;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 class="titre-projet">🚗 Robot Suiveur de Ligne</h1>
+    <p>Robot autonome basé sur Arduino NANO et capteurs infrarouges</p>
+  </header>
+
+  <main>
+    <div class="container">
+      <h2>📌 Description</h2>
+      <p>
+        Ce robot suiveur de ligne est basé sur une carte Arduino Nano et un ensemble de 8 capteurs infrarouges disposés à l’avant pour une détection précise de la trajectoire.
+Il est alimenté par deux batteries Li-ion 18650 et utilise deux moteurs à courant continu pour la propulsion.
+La combinaison du nombre élevé de capteurs et d’un algorithme de suivi permet d’obtenir une navigation stable, même dans les courbes serrées.
+Le montage intègre également un circuit d’alimentation sécurisé, garantissant la protection des composants.
+      </p>
+    </div>
+
+    <div class="container">
+      <h2>🛠️ Technologies utilisées</h2>
+      <ul>
+        <li>carte Arduino NANO </li>
+        <li>Capteurs infrarouge</li>
+        <li>Moteur pololu</li>
+	<li>Plaque PCB </li>
+        <li>Pilotes de moteurs L293D</li>
+        <li>Regulateur de tension 5V </li>
+      </ul>
+    </div>
+
+    <div class="container">
+      <h2>📷 Images</h2>
+      <div class="galerie">
+        <img src="images/suiveur1.jpeg" alt="Robot suiveur de ligne - Vue 1">
+        <img src="images/suiveur2.jpeg" alt="Robot suiveur de ligne - Vue 2">
+        <img src="images/suiveur3.jpeg" alt="Robot suiveur de ligne - Vue 3">
+      </div>
+    </div>
+
+    
+  </main>
+
+  <a href="index.html" class="btn-retour">⬅ Retour au portfolio</a>
+
+  <footer>
+  <p>📧 <a href="mailto:FarahBrahim350@gmail.com">FarahBrahim350@gmail.com</a> | 🔗 <a href="https://www.linkedin.com/in/farah-brahim-78807b275">LinkedIn</a></p>
+  </footer>
+</body>
+</html>
+
